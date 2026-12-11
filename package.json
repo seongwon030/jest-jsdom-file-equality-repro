@@ -1,0 +1,11 @@
+{
+  "name": "jest-jsdom-file-equality-repro",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2"
+  }
+}
